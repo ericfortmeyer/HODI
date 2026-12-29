@@ -8,7 +8,7 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <Authors>Eric Fortmeyer</Authors>
     <Description>A set of functions used to inject dependencies into HTTP handlers in F# web applications.</Description>
-    <Copyright>Copyright (c) Eric Fortmeyer 2026</Copyright>
+    <Copyright>Copyright (c) Eric Fortmeyer 2027</Copyright>
   	<PackageId>HODI</PackageId>
   	<PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
 	  <RepositoryType>git</RepositoryType>
@@ -16,7 +16,7 @@
     <PackageTags>F#, FSharp, dependency injection, giraffe</PackageTags>
     <SignAssembly>false</SignAssembly>
     <PackageIcon>hodi.png</PackageIcon>
-    <Version>2.4.2</Version>
+    <Version>2.5.0</Version>
     <IsAspNetCoreApp>true</IsAspNetCoreApp>
     <IsPackable>true</IsPackable>
     <PackageReadmeFile>README.md</PackageReadmeFile>
@@ -40,9 +40,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.15" />
-    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="[7.0,11.0)" />
-    <PackageReference Include="FSharp.Core" Version="[10.1.201,)" />
+    <PackageReference Include="Microsoft.AspNetCore.Http" Version="[2.3.*,)" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="[11.*,)" />
+    <PackageReference Include="FSharp.Core" Version="[11.*,)" />
   </ItemGroup>
 
 </Project>
