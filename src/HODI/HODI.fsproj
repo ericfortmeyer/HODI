@@ -42,7 +42,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Http" Version="[2.3.*,)" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="[11.*,)" />
-    <PackageReference Include="FSharp.Core" Version="[11.*,)" />
+    <PackageReference Include="FSharp.Core" Version="[10.*,)" />
   </ItemGroup>
 
 </Project>
