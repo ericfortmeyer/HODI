@@ -4,9 +4,9 @@
     "net10.0": {
       "FSharp.Core": {
         "type": "Direct",
-        "requested": "[10.1.201, )",
-        "resolved": "10.1.201",
-        "contentHash": "s5w9LWYurZ9yZdIppoIaYLkRadyT5s3u0wbQCb0J4bQd3ubIlIWQ3Nd5+ll1y3pv5OnTS373dP8T1S/BP46QXg=="
+        "requested": "[11.0.102, )",
+        "resolved": "11.0.102",
+        "contentHash": "ID3y/Xrnu9h0Ru9DjpElKngDthlpkRFAosvZIC8nOT7ZSkHwx94PDveovT6ktOKD4VvEEoWnEnamrhRyLANJ2Q=="
       },
       "Microsoft.AspNetCore.Http": {
         "type": "Direct",
