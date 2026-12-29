@@ -21,7 +21,6 @@
     <IsPackable>true</IsPackable>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageProjectUrl>https://github.com/ericfortmeyer/HODI</PackageProjectUrl>
-    <DisableImplicitFSharpCoreReference>true</DisableImplicitFSharpCoreReference>
   </PropertyGroup>
 
   <ItemGroup>
@@ -42,7 +41,6 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.15" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
-    <PackageReference Include="FSharp.Core" Version="[10.1.201,)" />
   </ItemGroup>
 
 </Project>
