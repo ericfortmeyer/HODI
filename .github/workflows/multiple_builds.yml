@@ -46,3 +46,6 @@ jobs:
       run: dotnet restore --force-evaluate
     - name: Build ${{ env.PROJECT_NAME }}
       run: dotnet build --verbosity quiet --configuration Release --no-restore --output nupkg src/${{ env.PROJECT_NAME }}
+  test:
+    uses: ericfortmeyer/HODI/.github/workflows/test.yml@main
+
