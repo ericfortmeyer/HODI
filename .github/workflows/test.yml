@@ -1,9 +1,0 @@
-name: Test Project
-on:
-  workflow_call:
-jobs:
-  test:
-    runs-on: ${{ matrix.os }}
-    steps:
-      - name: Test
-        run: dotnet test --verbosity normal

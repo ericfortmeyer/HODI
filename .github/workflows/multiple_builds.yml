@@ -44,8 +44,6 @@ jobs:
     - name: Restore Dependencies Windows
       if: ${{ matrix.os == 'windows-latest' }}
       run: dotnet restore --force-evaluate
-    - name: Build ${{ env.PROJECT_NAME }}
-      run: dotnet build --verbosity quiet --configuration Release --no-restore --output nupkg src/${{ env.PROJECT_NAME }}
-  test:
-    uses: ericfortmeyer/HODI/.github/workflows/test.yml@main
+    - name: Build ${{ env.PROJECT_NAME }} and Run Unit Tests
+      run: dotnet test --verbosity normal --configuration Release --no-restore src/${{ env.PROJECT_NAME }}
 
