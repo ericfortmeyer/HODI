@@ -1,15 +1,6 @@
 name: Test Project
 on:
-  pull_request:
-    types:
-      - opened
-    paths:
-      - '**.fs'
-      - '.github/workflows/test.yml'
-env:
-  DOTNET_SKIP_FIRST_TIME_EXPERIENCE: true
-  DOTNET_CLI_TELEMETRY_OPTOUT: true
-  DOTNET_NOLOGO: true
+  workflow_call:
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -22,5 +13,4 @@ jobs:
           cache-dependency-path: src/HODI/packages.lock.json
           dotnet-version: 10.0.*
       - name: Test
-        run: |
-          dotnet test --verbosity normal
+        run: dotnet test --verbosity normal
