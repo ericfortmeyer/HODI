@@ -42,11 +42,14 @@ jobs:
         cache: true
         cache-dependency-path: src/HODI/packages.lock.json
         dotnet-version: ${{ matrix.dotnet }}
-    - name: Restore Dependencies
+    - name: Restore Dependencies Ubuntu
       if: ${{ matrix.os == 'ubuntu-latest' }}
       run: dotnet restore --locked-mode
+    - name: Restore Dependencies Windows
+      if: ${{ matrix.os == 'windows-latest' }}
+      run: dotnet restore --force-evaluate
     - name: Create Release NuGet package
-      run: dotnet pack --verbosity normal --configuration Release --output nupkg src/${{ env.PROJECT_NAME }}
+      run: dotnet pack --verbosity normal --configuration Release --no-restore --output nupkg src/${{ env.PROJECT_NAME }}
     - name: Upload Artifacts
       uses: actions/upload-artifact@v7
       with:
