@@ -39,8 +39,8 @@ jobs:
     - name: Diagnostics
       run: |
         dotnet --list-sdks
-        dotnet msbuild src/$PROJECT_NAME/$PROJECT_NAME.fsproj -getProperty:FSharpCoreImplicitPackageVersion
-        dotnet msbuild src/$PROJECT_NAME/$PROJECT_NAME.fsproj -getItem:PackageReference
+        dotnet msbuild src/${{ env.PROJECT_NAME }} -getProperty:FSharpCoreImplicitPackageVersion 
+        dotnet msbuild src/${{ env.PROJECT_NAME }} -getItem:PackageReference
     - name: Build
       run: |
         dotnet build --configuration Release --verbosity quiet src/${{ env.PROJECT_NAME }}
