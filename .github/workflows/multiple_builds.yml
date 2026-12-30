@@ -11,6 +11,8 @@ on:
   push:
     paths:
       - '**.fs'
+      - '.github/workflows/multiple_builds.yml'
+      - '**/packages.lock.json'
 env:
   DOTNET_SKIP_FIRST_TIME_EXPERIENCE: true
   DOTNET_CLI_TELEMETRY_OPTOUT: true
