@@ -45,7 +45,7 @@ jobs:
     - name: Restore Dependencies
       run: dotnet restore --locked-mode
     - name: Create Release NuGet package
-      run: dotnet pack --verbosity normal --configuration Release --version $(git describe --tags --abbrev=0) --output nupkg src/${{ env.PROJECT_NAME }}
+      run: dotnet pack --verbosity normal --configuration Release --output nupkg src/${{ env.PROJECT_NAME }}
     - name: Upload Artifacts
       uses: actions/upload-artifact@v7
       with:
