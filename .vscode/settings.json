@@ -1,6 +1,7 @@
 {
     "conventionalCommits.scopes": [
         "multiple_builds",
-        "test"
+        "test",
+        "nuget"
     ]
 }
