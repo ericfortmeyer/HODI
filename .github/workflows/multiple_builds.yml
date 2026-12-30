@@ -40,9 +40,8 @@ jobs:
     - name: Diagnostics
       run: |
         dotnet --list-sdks
-        dotnet msbuild src/${{ env.PROJECT_NAME }} -targets
-        dotnet msbuild src/${{ env.PROJECT_NAME }} -getProperty:FSharpCoreImplicitPackageVersion 
-        dotnet msbuild src/${{ env.PROJECT_NAME }} -getItem:PackageReference
+        dotnet msbuild src/${{ env.PROJECT_NAME }} -p:TargetFramework=net10 -getProperty:FSharpCoreImplicitPackageVersion 
+        dotnet msbuild src/${{ env.PROJECT_NAME }} -p:TargetFramework=net10 -getItem:PackageReference
     - name: Build
       run: |
         dotnet build --configuration Release --verbosity quiet src/${{ env.PROJECT_NAME }}
