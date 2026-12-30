@@ -6,6 +6,8 @@ on:
     paths:
       - '**.fs'
       - '.github/workflows/coverage.yml'
+permissions:
+  contents: read
 env:
   DOTNET_SKIP_FIRST_TIME_EXPERIENCE: true
   DOTNET_CLI_TELEMETRY_OPTOUT: true
