@@ -12,7 +12,6 @@ on:
     paths:
       - '**.fs'
       - '.github/workflows/multiple_builds.yml'
-      - 'global.json'
       - '**/packages.lock.json'
 env:
   DOTNET_SKIP_FIRST_TIME_EXPERIENCE: true
@@ -27,7 +26,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [ ubuntu-latest ]
+        os: [ ubuntu-latest, windows-latest ]
         dotnet: [ '10.0.x' ]
     name: Dotnet ${{ matrix.dotnet }} ${{ matrix.os }} Runner
     steps:
@@ -38,19 +37,6 @@ jobs:
         cache: true
         cache-dependency-path: src/HODI/packages.lock.json
         dotnet-version: ${{ matrix.dotnet }}
-    - name: Diagnostics
-      run: |
-        dotnet --list-sdks
-        dotnet msbuild src/$PROJECT_NAME/$PROJECT_NAME.fsproj -getProperty:FSharpCoreImplicitPackageVersion
-        dotnet msbuild src/$PROJECT_NAME/$PROJECT_NAME.fsproj -getItem:PackageReference
     - name: Build
       run: |
         dotnet build --configuration Release --verbosity quiet src/${{ env.PROJECT_NAME }}
-    - name: Create Release NuGet package
-      run: |
-        dotnet pack --no-build --nologo --verbosity normal --configuration Release --output nupkg src/$PROJECT_NAME/$PROJECT_NAME.*proj
-    - name: Upload Artifacts
-      uses: actions/upload-artifact@v7
-      with:
-        name: nupkg
-        path: ./nupkg/*.nupkg
