@@ -4,9 +4,9 @@
     "net10.0": {
       "FSharp.Core": {
         "type": "Direct",
-        "requested": "[10.1.405, )",
-        "resolved": "10.1.405",
-        "contentHash": "uHt1YdyTdtPKtcD/OWkaxqRsG4RMOfWWxiCQjJ/VkkkJXHns5T5S/N7vBbz7F9Bsvv54ZJEVPaMLToIAomaocg=="
+        "requested": "[11.0.102, )",
+        "resolved": "11.0.102",
+        "contentHash": "ID3y/Xrnu9h0Ru9DjpElKngDthlpkRFAosvZIC8nOT7ZSkHwx94PDveovT6ktOKD4VvEEoWnEnamrhRyLANJ2Q=="
       },
       "Microsoft.AspNetCore.Http": {
         "type": "Direct",
@@ -85,6 +85,63 @@
         "dependencies": {
           "Microsoft.Extensions.Primitives": "8.0.0"
         }
+      }
+    },
+    "net11.0": {
+      "FSharp.Core": {
+        "type": "Direct",
+        "requested": "[11.0.102, )",
+        "resolved": "11.0.102",
+        "contentHash": "ID3y/Xrnu9h0Ru9DjpElKngDthlpkRFAosvZIC8nOT7ZSkHwx94PDveovT6ktOKD4VvEEoWnEnamrhRyLANJ2Q=="
+      },
+      "Microsoft.AspNetCore.Http": {
+        "type": "Direct",
+        "requested": "[2.3.15, )",
+        "resolved": "2.3.15",
+        "contentHash": "S7JW50QRkeuiEfmdn4tuTEZw3ehl0QNQBpNAwm5EgIkdxmzXo60AnlS62gKIi9mBFdnKW6zxmKZEs4Hghuzeew==",
+        "dependencies": {
+          "Microsoft.AspNetCore.Http.Abstractions": "2.3.14",
+          "Microsoft.AspNetCore.WebUtilities": "2.3.14",
+          "Microsoft.Extensions.ObjectPool": "8.0.11",
+          "Microsoft.Net.Http.Headers": "2.3.14"
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection": {
+        "type": "Direct",
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "jP60yZEsYAVbGHSGHF8oi/QBdDo+X1D0iH21/19Wv5BcUxhCILwjNS3qMAn+IDLiAceN9wXCvBx1VWUaT6Z4YQ=="
+      },
+      "Microsoft.AspNetCore.Http.Abstractions": {
+        "type": "Transitive",
+        "resolved": "2.3.14",
+        "contentHash": "QZAX9SnL88A/ea0XV/GpyH93gwdP81n8XRq/WxpL119lf951LPCKCvejzLUV1cFabFW3AlhXSxZ8jY9DGBsqyA==",
+        "dependencies": {
+          "Microsoft.AspNetCore.Http.Features": "2.3.13"
+        }
+      },
+      "Microsoft.AspNetCore.Http.Features": {
+        "type": "Transitive",
+        "resolved": "2.3.13",
+        "contentHash": "B4qCTzbJlz/pLUThK/bkh+ENcw/54Ugd+OiE1H2t9hI9vdjzz1ZKsHx/EWDi1wDx2eaXKltw9V41DTAEzSm7IA=="
+      },
+      "Microsoft.AspNetCore.WebUtilities": {
+        "type": "Transitive",
+        "resolved": "2.3.14",
+        "contentHash": "JNxkqDRnjKFmuGNyB8zhWzMEEHpsZM2J2PnXfqzV0NnaJv+ESllCmaguege+NfUAx8h8ywLd2IBYZm0BuFkgjQ==",
+        "dependencies": {
+          "Microsoft.Net.Http.Headers": "2.3.13"
+        }
+      },
+      "Microsoft.Extensions.ObjectPool": {
+        "type": "Transitive",
+        "resolved": "8.0.11",
+        "contentHash": "6ApKcHNJigXBfZa6XlDQ8feJpq7SG1ogZXg6M4FiNzgd6irs3LUAzo0Pfn4F2ZI9liGnH1XIBR/OtSbZmJAV5w=="
+      },
+      "Microsoft.Net.Http.Headers": {
+        "type": "Transitive",
+        "resolved": "2.3.14",
+        "contentHash": "sQSeH/noFADyP7/WIdOHevM0GOkkxzqkqVw48E1u8mi6kUL5qWDfJ3vY/VY3TWutYRKGGYDH+a5fL89ey2ZWrg=="
       }
     }
   }

@@ -28,7 +28,7 @@ jobs:
     strategy:
       matrix:
         os: [ ubuntu-latest, windows-latest ]
-        dotnet: [ '10.0.x' ]
+        dotnet: [ '10.0.x', '11.0.x' ]
     name: Dotnet ${{ matrix.dotnet }} ${{ matrix.os }} Runner
     steps:
     - uses: actions/checkout@v7
@@ -38,11 +38,7 @@ jobs:
         cache: true
         cache-dependency-path: src/HODI/packages.lock.json
         dotnet-version: ${{ matrix.dotnet }}
-    - name: Restore Dependencies Ubuntu
-      if: ${{ matrix.os == 'ubuntu-latest' }}
-      run: dotnet restore --locked-mode
-    - name: Restore Dependencies Windows
-      if: ${{ matrix.os == 'windows-latest' }}
+    - name: Restore Dependencies
       run: dotnet restore --force-evaluate
     - name: Build ${{ env.PROJECT_NAME }} and Run Unit Tests
       run: dotnet test --verbosity normal --configuration Release --no-restore src/${{ env.PROJECT_NAME }}
