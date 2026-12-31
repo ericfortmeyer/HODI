@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".github/workflows/coverage.yml" />
+    <File Path=".github/workflows/multiple_builds.yml" />
+    <File Path=".github/workflows/publish.yml" />
+    <File Path=".github/workflows/release_build.yml" />
+    <File Path="coverlet.runsettings" />
+    <File Path="LICENSE" />
+    <File Path="nuget.config" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/HODI/HODI.fsproj" />
+  </Folder>
+  <Project Path="tests/HODI.Tests/HODI.Tests.fsproj" />
+</Solution>

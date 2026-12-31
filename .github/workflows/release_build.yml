@@ -6,8 +6,10 @@ env:
   DOTNET_CLI_TELEMETRY_OPTOUT: true
   DOTNET_NOLOGO: true
   PROJECT_NAME: HODI
+  PROJECT_VERSION: ${{ github.ref_name }}
 jobs:
   build-release:
+    if: ${{ github.ref_type == 'tag'}}
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
@@ -22,11 +24,9 @@ jobs:
         cache: true
         cache-dependency-path: src/HODI/packages.lock.json
         dotnet-version: ${{ matrix.dotnet }}
-    - name: Release Build
-      run: dotnet build --configuration Release --nologo --verbosity quiet src/$PROJECT_NAME
     - name: Create Release NuGet package
       run: |
-        dotnet pack --no-build --nologo --verbosity normal --configuration Release --output nupkg src/$PROJECT_NAME/$PROJECT_NAME.*proj
+        dotnet pack --nologo --verbosity normal --configuration Release --version ${{ env.PROJECT_VERSION }} --output nupkg src/${{ env.PROJECT_NAME }}
     - name: Upload Artifacts
       uses: actions/upload-artifact@v7
       with:
