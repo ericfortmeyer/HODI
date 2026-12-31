@@ -26,7 +26,12 @@ jobs:
         dotnet-version: ${{ matrix.dotnet }}
     - name: Create Release NuGet package
       run: |
-        dotnet pack --nologo --verbosity normal --configuration Release --version ${{ env.PROJECT_VERSION }} --output nupkg src/${{ env.PROJECT_NAME }}
+        dotnet pack \
+        --nologo \
+        --verbosity normal \
+        --configuration Release \
+        --version "${PROJECT_VERSION#v}" \
+        --output nupkg src/${{ env.PROJECT_NAME }}
     - name: Upload Artifacts
       uses: actions/upload-artifact@v7
       with:
