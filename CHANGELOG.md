@@ -1,3 +1,31 @@
+## v2.5.1 (2026-12-30)
+
+### Fix
+
+- **release_build**: use valid version string
+
+## v2.5.0 (2026-12-30)
+
+## v2.4.6 (2026-12-28)
+
+### Fix
+
+- remove fsharp explicit version
+
+## v2.4.5 (2026-12-28)
+
+### Fix
+
+- upgrade microsoft extensions dependency injection to v11
+
+## v2.4.4 (2026-12-28)
+
+## v2.4.3 (2026-12-28)
+
+### Fix
+
+- **deps**: upgrade Microsoft.AspNetCore.Http to 2.3.15 to address security advisory
+
 ## v2.4.1 (2026-07-25)
 
 ### Fix
@@ -62,12 +90,6 @@
 
 - **README.md**: change logo alignment to center
 
-## v2.0.2 (2023-01-20)
-
-### Fix
-
-- **README.md**: change logo alignment to center
-
 ## v2.0.2 (2022-10-25)
 
 ## v2.0.1 (2022-10-25)
@@ -80,27 +102,36 @@
 
 - **injectplus**: minor refactor
 
-# 2.0.0 (Apr 3 2022)
+## v2.0.0 (2022-04-03)
 
-- Add more functions
+### Feat
 
-# 1.2.5 (Apr 2 2022)
+- remove deprecated specialized functions
 
-## Feature
+## v1.2.5 (2022-04-03)
 
-- Create more injectors
+### Feat
 
-## Test
+- create more injectors
 
-- Minor refactor
+## v1.2.4 (2022-04-02)
 
-# 1.2.3 (Apr 2 2022)
+## v1.2.3 (2022-04-02)
 
-## CI
+## v1.2.201 (2021-09-27)
 
-- **github**: Update workflow
+## v1.2.2 (2021-09-27)
 
-## Build
+## v1.2.1 (2021-09-27)
 
-- **dotnet**: Update target framework
+## v1.2.0 (2021-04-25)
 
+## v1.1.1 (2021-04-24)
+
+## v1.1.0 (2021-04-21)
+
+## v1.0.3 (2021-04-21)
+
+## v1.0.1 (2021-04-17)
+
+## v1.0.0 (2021-04-16)
